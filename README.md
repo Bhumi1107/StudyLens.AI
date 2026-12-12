@@ -8,7 +8,19 @@ An experimental AI-powered, syllabus-aware study material filter that prioritize
 
 The first version is a lightweight lexical NLP baseline, not a trained neural language model. It uses TF-IDF-style word weighting fitted to the syllabus and cosine similarity to rank note paragraphs against individual syllabus topics. No external libraries, account, API key, or network connection is required.
 
-## Run
+## Run the local browser app
+
+Requires Python 3.10 or newer. No packages to install.
+
+```bash
+python app.py
+```
+
+Open http://127.0.0.1:8000 on the same computer. Paste syllabus topics and notes or load the fictional DBMS example. Relevant results are expanded by default; review and low-relevance sections remain available. The server binds to localhost only and does not store submissions. This is a local prototype, not a deployed service.
+
+Six local HTTP checks passed: home page, demo results, custom input, escaping HTML, missing syllabus and missing notes. Browser visual rendering has not been tested.
+
+## Run the command-line model
 
 Requires Python 3.10 or newer.
 
