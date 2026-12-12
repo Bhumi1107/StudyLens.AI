@@ -1,0 +1,3 @@
+SQL queries joins select
+database normalization functional dependencies
+transactions ACID properties concurrency

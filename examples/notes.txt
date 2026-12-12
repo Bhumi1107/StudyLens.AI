@@ -1,0 +1,9 @@
+SQL select queries use joins to combine database tables.
+
+Database normalization uses functional dependencies.
+
+Transactions preserve ACID properties during concurrency.
+
+A database may store photographs, travel receipts, and unrelated festival advertisements.
+
+Photosynthesis converts sunlight into chemical energy.
